@@ -1,6 +1,9 @@
 # Changelog
 
-## [v1.1.0]
+## [v1.0.1] - 2026-12-06
+
+### Fixed
+- Restore window drops onto workspace cards on Hyprland 0.57 by registering the left mouse release separately from the native window drag.
 
 ### Added
 - Auto-register keybindings via background service (`Service.qml`) without manual `bindings.lua` setup.
