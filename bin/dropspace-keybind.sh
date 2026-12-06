@@ -96,7 +96,9 @@ bind_mouse_release() {
     any(.[]; .modmask == 64 and .key == "mouse:272" and .release == true and .description == "DropSpace: Drop window to workspace")')
 
   if [[ $has_drop_release != "true" ]]; then
-    hyprctl eval "o.bind('SUPER + mouse:272', $(lua_str "$MOUSE_DESCRIPTION"), [[$HANDLER]], { mouse = true, release = true })" >/dev/null
+    # mouse:272 selects the button. The mouse flag is reserved for interactive drag bindings.
+    local result
+    result=$(hyprctl eval "o.bind('SUPER + mouse:272', $(lua_str "$MOUSE_DESCRIPTION"), [[$HANDLER]], { release = true })") || fail "$result"
   fi
 
   # Ensure default Move window is also present
