@@ -5,7 +5,8 @@ Visual workspace drag-and-drop overlay for Omarchy.
 Drag a window onto a workspace card at the top of the screen to move the window and focus the target workspace.
 
 
-<video src="https://github.com/user-attachments/assets/8f11551c-c3ed-413b-a9ed-dd6e6c67c1cd" controls></video>
+https://github.com/user-attachments/assets/8f11551c-c3ed-413b-a9ed-dd6e6c67c1cd
+
 ## Installation
 
 ```sh
